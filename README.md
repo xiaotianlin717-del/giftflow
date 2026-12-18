@@ -1,6 +1,71 @@
-# GiftFlow
+<div align="center">
 
-AI 个性化数字礼物与互动贺卡创作平台。当前工程版本为 V3.0.0-alpha.1：在保留编辑、草稿、分享和 AI 背景接口的基础上，提供 24 个主题、主题化收件互动、可跳过的祝福揭晓、重播入口与响应式分享页。此版本仍是 alpha，不代表完整商业化或生产发布验收。
+# 🎁 GiftFlow
+
+### 把心意，做成一份特别的礼物。
+
+AI-Powered Interactive Greeting Card Platform
+
+![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=nextdotjs)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
+![Version](https://img.shields.io/badge/Version-3.0.0--alpha.1-orange)
+![CI](../../actions/workflows/ci.yml/badge.svg)
+
+基于 Next.js、React 与 AI 图片生成技术的个性化互动电子贺卡平台。
+
+[项目源码](../../) ·
+[功能介绍](#已实现功能) ·
+[本地启动](#本地启动) ·
+[技术架构](docs/ARCHITECTURE.md)
+
+</div>
+
+---
+
+## 项目介绍
+
+GiftFlow 将个性化电子贺卡设计、实时编辑、主题互动动画、
+AI 图片生成及二维码分享整合到统一的创作平台。
+
+从选择灵感模板到发送一份专属祝福，让数字礼物拥有更多仪式感。
+
+## 项目展示
+
+### 01 · 首页
+
+![GiftFlow 首页](docs/screenshots/home.png)
+
+### 02 · 24 种主题模板
+
+![主题模板库](docs/screenshots/templates.png)
+
+### 03 · 实时贺卡编辑器
+
+![贺卡编辑器](docs/screenshots/editor.png)
+
+### 04 · 移动端体验
+
+<div align="center">
+  <img src="docs/screenshots/mobile.png" width="280" alt="GiftFlow 移动端" />
+</div>
+
+## 项目亮点
+
+| 模块 | 功能 |
+| --- | --- |
+| Creative Templates | 24 种个性化贺卡主题 |
+| Live Editor | 实时内容编辑与视觉预览 |
+| AI Image Lab | 可配置的 AI 背景生成接口 |
+| Interactive Experience | 信封、礼物、星空等主题互动 |
+| Audio Experience | 轻柔氛围音与播放控制 |
+| Smart Sharing | 独立链接与二维码分享 |
+| Cloud Storage | Supabase 云端分享支持 |
+| Automated Testing | 单元测试与 GitHub Actions |
+
+当前版本：V3.0.0-alpha.1
+
+在线体验地址将在公网部署完成后更新。
 
 ## 技术栈
 
@@ -15,11 +80,11 @@ AI 个性化数字礼物与互动贺卡创作平台。当前工程版本为 V3.0
 
 ```bash
 npm install
-cp .env.example .env.local
+Copy-Item .env.example .env.local
 npm run dev
 ```
 
-访问 http://localhost:3000。
+启动成功后，打开 [本地体验地址](http://localhost:3000/)。该地址仅用于本地开发。
 
 ## 已实现功能
 
