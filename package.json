@@ -1,0 +1,36 @@
+{
+  "name": "giftflow",
+  "version": "3.0.0-alpha.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "framer-motion": "12.23.12",
+    "lucide-react": "0.468.0",
+    "next": "15.5.9",
+    "qrcode.react": "4.2.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.1",
+    "eslint-config-next": "15.5.9",
+    "typescript": "5.9.3",
+    "vitest": "4.0.15"
+  },
+  "overrides": {
+    "motion-dom": "12.23.12"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
